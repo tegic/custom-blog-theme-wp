@@ -1,0 +1,98 @@
+/*
+Theme Name: first_custom_theme
+Author: Maksym Kruhlyk
+Author URI: https://portfolio-mkruhlyk.vercel.app/
+
+*/
+
+
+html, body{
+    height: 100%;
+    margin: 0;
+}
+
+
+#site-header{
+    display: flex;
+    padding: 15px 10px 10px 20px;
+}
+
+#site-footer{
+    padding: 10px;
+}
+
+.container-main-page{
+    padding: 0px 20px;
+}
+
+.entry-content{
+    margin: 0;
+    font-size: 16px;
+}
+
+
+.entry-content p{
+    margin-bottom: 5px;
+}
+
+.post-link{
+    text-decoration: none !important;
+    color: var(--link-color);
+}
+
+.h2-post-link{
+    margin-bottom: 2px;
+}
+
+.menu-post-container{
+    padding-left: 5vw;
+    margin-bottom: 10px;
+}
+
+.header-logo{
+    max-height: 5vh;
+}
+
+.footer{
+    background-color: ghostwhite;
+    text-align: right;
+}
+
+.site-wrapper{
+    min-height: calc(100% - 4em);
+    display: flex;
+    flex-direction: column;
+}
+
+main{
+    flex: 1;
+}
+
+.night-mode-btn{
+    margin-left: auto;
+}
+
+:root{
+    --bg-color: #ffffff;
+    --text-color: black;
+    --link-color: blue;
+}
+
+[theme="dark"] {
+    --bg-color: #00112b;
+    --text-color: ghostwhite;
+    --link-color: ghostwhite;
+}
+
+
+
+
+body, footer{
+    background: var(--bg-color) !important;
+    color: var(--text-color) !important;
+}
+
+
+#logo{
+    display: none;
+}
