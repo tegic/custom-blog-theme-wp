@@ -17,7 +17,7 @@ get_header();
 				<a href="<?php the_permalink();?>" class="post-link"> 
 					<?php the_title(); ?> ➡
 					<div class="entry-content">
-							<?php echo custom_excerpt_by_symbols(30); ?>
+							<?php echo custom_excerpt_by_symbols(100); ?>
 					</div>
 				</a>
 				</h2>
