@@ -5,6 +5,10 @@ Author URI: https://portfolio-mkruhlyk.vercel.app/
 
 */
 
+/* *{
+    transition: all 0.1s ease;
+} */
+
 
 html, body{
     height: 100%;
@@ -18,7 +22,8 @@ html, body{
 }
 
 #site-footer{
-    padding: 10px;
+    /* padding: 10px; */
+    background-color: transparent;
 }
 
 .container-main-page{
@@ -73,23 +78,46 @@ main{
 }
 
 :root{
-    --bg-color: #ffffff;
+    --bg-color: ghostwhite;
     --text-color: black;
     --link-color: blue;
+    --bg-image: url('images/background.png') no-repeat !important;
 }
 
-[theme="dark"] {
+body[theme="dark"] {
+    --bg-color: #00112b;
+    --text-color: ghostwhite;
+    --link-color: ghostwhite;
+    --bg-image: url('images/background_black.png') no-repeat !important;
+}
+
+#dark_mode_btn[theme="dark"] {
     --bg-color: #00112b;
     --text-color: ghostwhite;
     --link-color: ghostwhite;
 }
 
-
-
+#dark_mode_btn{
+    border-color: var(--text-color);
+    color: var(--text-color);
+}
 
 body, footer{
-    background: var(--bg-color) !important;
     color: var(--text-color) !important;
+}
+
+footer{
+    width: max-content;
+    height: min-content;
+    padding: 0;
+    margin-left: auto;
+    margin-right: 20px;
+}
+
+body{
+    background-color: #040025 !important;
+    background: var(--bg-image);
+    background-size: cover !important;
 }
 
 

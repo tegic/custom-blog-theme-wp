@@ -7,7 +7,7 @@ get_header();
 ?>
 
 <main id="main">
-    <input type="button" value="⬅ Back" onclick="history.back();" class="btn btn-outline-secondary"/>
+    <input type="button" value="⬅ Back" onclick="window.location.href='<?php echo home_url(); ?>'" class="btn btn-outline-secondary"/>
     <?php
     if ( have_posts() ) :
         while ( have_posts() ) : the_post();
